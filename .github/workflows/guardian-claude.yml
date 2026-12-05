@@ -69,7 +69,7 @@ jobs:
           # Sin el GITHUB_TOKEN en git: así Claude empuja con el token de la App y sus commits disparan CI.
           persist-credentials: false
       # Entorno del proyecto para que Claude corra lint, pruebas y escenarios antes de abrir el PR.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .nvmrc
           cache: npm
@@ -92,7 +92,7 @@ jobs:
           mv .guardian-db /tmp/guardian-db
           npm ci --prefix /tmp/guardian-db/tools/db --ignore-scripts
           node /tmp/guardian-db/tools/db/migrar.ts db/migraciones
-      - uses: anthropics/claude-code-action@db77d4d3c98f3f6380e7cd45ffba2342a3dbde3c # v1
+      - uses: anthropics/claude-code-action@9f8ede8e419ef9c96137a6e6da7e943d25a08412 # v1
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           anthropic_api_key: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN == '' && secrets.ANTHROPIC_API_KEY || '' }}
@@ -168,7 +168,7 @@ jobs:
           persist-credentials: false
           sparse-checkout: scripts
           path: .guardian
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
       - id: elegir
@@ -229,7 +229,7 @@ jobs:
           ref: main
           fetch-depth: 1
           persist-credentials: false
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .nvmrc
           cache: npm
@@ -253,7 +253,7 @@ jobs:
           npm ci --prefix /tmp/guardian-db/tools/db --ignore-scripts
           node /tmp/guardian-db/tools/db/migrar.ts db/migraciones
       - id: claude
-        uses: anthropics/claude-code-action@db77d4d3c98f3f6380e7cd45ffba2342a3dbde3c # v1
+        uses: anthropics/claude-code-action@9f8ede8e419ef9c96137a6e6da7e943d25a08412 # v1
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           anthropic_api_key: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN == '' && secrets.ANTHROPIC_API_KEY || '' }}
