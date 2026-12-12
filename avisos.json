@@ -55,31 +55,29 @@
   },
   "curvas": {
     "jjhoncv/guardian": {
-      "desvio": 43,
+      "desvio": 50,
       "fase": "Fase 6 — Base de datos"
     },
     "jjhoncv/vencimientos": {
-      "desvio": 43,
+      "desvio": 50,
       "fase": null
     },
     "jjhoncv/vitrina": {
-      "desvio": 18,
+      "desvio": 25,
       "fase": null
     },
     "jjhoncv/info-site": {
-      "desvio": 34,
+      "desvio": 41,
       "fase": "Fase 2 — Portada y proyectos"
     }
   },
   "semanal": {
-    "jjhoncv/guardian": 43,
-    "jjhoncv/vencimientos": 43,
-    "jjhoncv/vitrina": 18,
-    "jjhoncv/info-site": 34
+    "jjhoncv/guardian": 50,
+    "jjhoncv/vencimientos": 50,
+    "jjhoncv/vitrina": 25,
+    "jjhoncv/info-site": 41
   },
   "hechos": {
-    "2026-11-27|manana": "2026-11-27T13:07:18.482Z",
-    "2026-11-27|noche": "2026-11-28T00:07:18.211Z",
     "2026-11-28|semanal": "2026-11-28T13:07:16.763Z",
     "2026-11-28|noche": "2026-11-29T00:07:16.372Z",
     "2026-11-30|manana": "2026-11-30T13:07:20.973Z",
@@ -103,6 +101,7 @@
     "2026-12-10|manana": "2026-12-10T13:07:16.977Z",
     "2026-12-10|noche": "2026-12-11T00:07:21.031Z",
     "2026-12-11|manana": "2026-12-11T13:07:16.490Z",
-    "2026-12-11|noche": "2026-12-12T00:07:30.124Z"
+    "2026-12-11|noche": "2026-12-12T00:07:30.124Z",
+    "2026-12-12|semanal": "2026-12-12T13:22:17.233Z"
   }
 }
