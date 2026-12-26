@@ -44,7 +44,9 @@
     "jjhoncv/info-site|token-urgente|https://app.netlify.com/user/applications#personal-access-tokens": "2026-11-05T13:07:16.891Z",
     "jjhoncv/vencimientos|token-urgente|https://app.netlify.com/user/applications#personal-access-tokens": "2026-11-05T13:07:16.891Z",
     "jjhoncv/info-site|foco|«Fase # — Portada y proyectos» lleva # día de atraso": "2026-11-13T00:07:18.430Z",
-    "jjhoncv/info-site|foco|«Fase # — Portada y proyectos» lleva # días de atraso": "2026-11-14T00:07:16.188Z"
+    "jjhoncv/info-site|foco|«Fase # — Portada y proyectos» lleva # días de atraso": "2026-11-14T00:07:16.188Z",
+    "jjhoncv/guardian|token|https://app.netlify.com/user/applications#personal-access-tokens": "2026-12-26T13:07:33.141Z",
+    "jjhoncv/guardian|token|https://github.com/settings/personal-access-tokens": "2026-12-26T13:07:33.141Z"
   },
   "colores": {
     "jjhoncv/guardian": "rojo",
@@ -55,31 +57,29 @@
   },
   "curvas": {
     "jjhoncv/guardian": {
-      "desvio": 57,
+      "desvio": 64,
       "fase": "Fase 6 — Base de datos"
     },
     "jjhoncv/vencimientos": {
-      "desvio": 57,
+      "desvio": 64,
       "fase": null
     },
     "jjhoncv/vitrina": {
-      "desvio": 32,
+      "desvio": 39,
       "fase": null
     },
     "jjhoncv/info-site": {
-      "desvio": 48,
+      "desvio": 55,
       "fase": "Fase 2 — Portada y proyectos"
     }
   },
   "semanal": {
-    "jjhoncv/guardian": 57,
-    "jjhoncv/vencimientos": 57,
-    "jjhoncv/vitrina": 32,
-    "jjhoncv/info-site": 48
+    "jjhoncv/guardian": 64,
+    "jjhoncv/vencimientos": 64,
+    "jjhoncv/vitrina": 39,
+    "jjhoncv/info-site": 55
   },
   "hechos": {
-    "2026-12-11|manana": "2026-12-11T13:07:16.490Z",
-    "2026-12-11|noche": "2026-12-12T00:07:30.124Z",
     "2026-12-12|semanal": "2026-12-12T13:22:17.233Z",
     "2026-12-12|noche": "2026-12-13T00:07:23.020Z",
     "2026-12-14|manana": "2026-12-14T13:07:17.455Z",
@@ -103,6 +103,7 @@
     "2026-12-24|manana": "2026-12-24T13:07:34.618Z",
     "2026-12-24|noche": "2026-12-25T00:07:21.458Z",
     "2026-12-25|manana": "2026-12-25T13:07:23.133Z",
-    "2026-12-25|noche": "2026-12-26T00:07:21.667Z"
+    "2026-12-25|noche": "2026-12-26T00:07:21.667Z",
+    "2026-12-26|semanal": "2026-12-26T13:07:33.141Z"
   }
 }
