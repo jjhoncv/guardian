@@ -13,19 +13,19 @@
     "color": "rojo",
     "emoji": "🔴",
     "motivos": [
-      "«Fase 6 — Base de datos» lleva 63 días de atraso"
+      "«Fase 6 — Base de datos» lleva 64 días de atraso"
     ],
     "alertas": [
       {
         "gravedad": "rojo",
-        "texto": "«Fase 6 — Base de datos» lleva 63 días de atraso",
+        "texto": "«Fase 6 — Base de datos» lleva 64 días de atraso",
         "accion": "Decide: achicar el alcance de la fase o reprogramar su fecha"
       }
     ],
-    "diasAtraso": 63,
+    "diasAtraso": 64,
     "pausa": false
   },
-  "actualizado": "2026-12-26T16:47:52.398Z",
+  "actualizado": "2026-12-27T17:17:51.972Z",
   "vencimientos": [
     {
       "secreto": "GUARDIAN_DESPERTADOR_TOKEN",
