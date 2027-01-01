@@ -49,7 +49,8 @@
     "jjhoncv/guardian|token|https://github.com/settings/personal-access-tokens": "2026-12-26T13:07:33.141Z",
     "jjhoncv/guardian|token-urgente|https://app.netlify.com/user/applications#personal-access-tokens": "2026-12-31T13:07:24.158Z",
     "jjhoncv/guardian|token-urgente|https://github.com/settings/personal-access-tokens": "2026-12-31T13:07:24.158Z",
-    "jjhoncv/vencimientos|token|https://github.com/settings/personal-access-tokens": "2026-12-31T13:07:24.158Z"
+    "jjhoncv/vencimientos|token|https://github.com/settings/personal-access-tokens": "2026-12-31T13:07:24.158Z",
+    "jjhoncv/guardian|token|https://github.com/jjhoncv/guardian/settings/secrets/actions": "2027-01-01T13:07:18.416Z"
   },
   "colores": {
     "jjhoncv/guardian": "rojo",
@@ -60,19 +61,19 @@
   },
   "curvas": {
     "jjhoncv/guardian": {
-      "desvio": 69,
+      "desvio": 70,
       "fase": "Fase 6 — Base de datos"
     },
     "jjhoncv/vencimientos": {
-      "desvio": 69,
+      "desvio": 70,
       "fase": null
     },
     "jjhoncv/vitrina": {
-      "desvio": 44,
+      "desvio": 45,
       "fase": null
     },
     "jjhoncv/info-site": {
-      "desvio": 60,
+      "desvio": 61,
       "fase": "Fase 2 — Portada y proyectos"
     }
   },
@@ -83,8 +84,6 @@
     "jjhoncv/info-site": 55
   },
   "hechos": {
-    "2026-12-17|manana": "2026-12-17T13:07:17.937Z",
-    "2026-12-17|noche": "2026-12-18T00:07:30.769Z",
     "2026-12-18|manana": "2026-12-18T13:07:22.585Z",
     "2026-12-18|noche": "2026-12-19T00:07:20.787Z",
     "2026-12-19|semanal": "2026-12-19T13:37:23.287Z",
@@ -108,6 +107,7 @@
     "2026-12-30|manana": "2026-12-30T13:07:37.239Z",
     "2026-12-30|noche": "2026-12-31T00:07:21.378Z",
     "2026-12-31|manana": "2026-12-31T13:07:24.158Z",
-    "2026-12-31|noche": "2027-01-01T00:07:21.288Z"
+    "2026-12-31|noche": "2027-01-01T00:07:21.288Z",
+    "2027-01-01|manana": "2027-01-01T13:07:18.416Z"
   }
 }
